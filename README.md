@@ -42,6 +42,15 @@ cd EventPhotoStudio
 .\Launch_EventPhotoStudio.bat
 ```
 
+### macOS Quick Start
+1. Install Python 3.11+ from [python.org/downloads/macos](https://www.python.org/downloads/macos/) *(includes `tkinter`; if using Homebrew, run `brew install python python-tk`)*.
+2. Clone or download the repo, open **Terminal** in the `EventPhotoStudio` folder, and run:
+   ```bash
+   chmod +x Launch_EventPhotoStudio.command
+   ./Launch_EventPhotoStudio.command
+   ```
+   *(After the first run, you can also double-click `Launch_EventPhotoStudio.command` in Finder.)*
+
 ### Option C: Standalone `.exe` (Releases)
 1. Download `EventPhotoStudio.exe` from the **Releases** page.
 2. Double-click to run.

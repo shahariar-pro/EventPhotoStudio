@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import os
 from pathlib import Path
+import subprocess
+import sys
 import threading
 import tkinter as tk
 from tkinter import filedialog, messagebox
@@ -241,7 +243,12 @@ class BatchOptimizerTab(ctk.CTkFrame):
 
     def _open_output_folder(self) -> None:
         if self.last_output_dir and self.last_output_dir.exists():
-            os.startfile(str(self.last_output_dir))
+            if sys.platform == "win32":
+                os.startfile(str(self.last_output_dir))
+            elif sys.platform == "darwin":
+                subprocess.run(["open", str(self.last_output_dir)], check=False)
+            else:
+                subprocess.run(["xdg-open", str(self.last_output_dir)], check=False)
 
     def _start_batch(self) -> None:
         if not self.files:
