@@ -29,18 +29,23 @@ A lightweight Windows desktop application for preparing event photos (iPhone `.h
 
 ## Quick Start (Windows)
 
-### Option A: Standalone `.exe` (No Python Required)
-1. Download `EventPhotoStudio.exe` from the **Releases** page.
-2. Double-click to run *(if Windows SmartScreen prompts on first launch, click **More info → Run anyway**)*.
+### Option A: One-Click Launcher (Recommended — No Smart App Control Block)
+1. Download the repository (**Code → Download ZIP** and extract it, or `git clone https://github.com/shahariar-pro/EventPhotoStudio.git`).
+2. Double-click **`Launch_EventPhotoStudio.bat`**.
+   - On the first run, it automatically checks for Python (installing it via `winget` if needed), creates `.venv`, installs dependencies, and launches the app.
+   - On every run after that, it opens instantly.
 
-### Option B: Run from Source
+### Option B: Run via PowerShell
 ```powershell
 git clone https://github.com/shahariar-pro/EventPhotoStudio.git
 cd EventPhotoStudio
-python -m venv .venv
-.\.venv\Scripts\pip install -r requirements.txt
-.\.venv\Scripts\python app.py
+.\Launch_EventPhotoStudio.bat
 ```
+
+### Option C: Standalone `.exe` (Releases)
+1. Download `EventPhotoStudio.exe` from the **Releases** page.
+2. Double-click to run.
+   > **Note on Windows 11 Smart App Control / SmartScreen:** Because this open-source `.exe` is not signed with a paid code-signing certificate, Windows SmartScreen may show *"More info → Run anyway"*, or Windows 11 **Smart App Control** (when enabled) may block unsigned `.exe` downloads altogether. If that happens, use **Option A (`Launch_EventPhotoStudio.bat`)**.
 
 ---
 
