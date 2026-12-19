@@ -4,7 +4,17 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-A lightweight Windows desktop application for preparing event photos (iPhone `.heic` and DSLR `.jpg`/`.png`) for websites under **1 MB** without sacrificing visual quality—plus an interactive **2–4 photo collage maker**.
+A lightweight Windows & macOS desktop application for preparing event photos (iPhone `.heic` and DSLR `.jpg`/`.png`) for websites under **1 MB** without sacrificing visual quality—plus an interactive **2–4 photo collage maker**.
+
+---
+
+## Screenshots
+
+### Batch Photo Optimizer (`< 1 MB` JPG)
+![Batch Photo Optimizer](docs/screenshots/batch-optimizer.png)
+
+### Interactive Collage Maker (2–4 Photos)
+![Collage Maker](docs/screenshots/collage-maker.png)
 
 ---
 
